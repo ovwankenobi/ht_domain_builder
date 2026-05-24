@@ -1,0 +1,36 @@
+This is the library for the building of model domains\
+
+
+GUI for building model
+
+
+# base visuals
+
+global base map
+    geojson boundaries
+    osm
+    satellite
+active faults
+
+
+
+
+
+#choosing the area of the domain
+
+Integrate watersheds
+Generate geojson boundbox
+buffer area based on the distance on the fault
+
+# Generating grid 
+
+Generate grid based on specific resolution
+Generate quadtree grid based on resolution max min
+
+# Parameters to be integrated in the domain
+
+Choosing bathymetry and topography
+integrate lithos #Dana's development
+integrate exposure #future
+
+
